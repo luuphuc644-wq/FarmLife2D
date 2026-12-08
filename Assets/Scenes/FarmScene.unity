@@ -148,6 +148,38 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c89cc8ab058b62439bc62521dad403d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameStart
+  groundMap: {fileID: 1667205573}
+  characterFrames:
+  - {fileID: 7595986285605212588, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 533925764876870624, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 3373380426956494817, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 459816943466525491, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 5902472224145541201, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 5704146936193991084, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: -5312978444038240032, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 1494002176974529289, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 1518413977272292722, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 1804082577669914558, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: -3681317567185701923, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: -1238460308712774548, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 4608324168894639126, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 3328763754989776407, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 2184765777873843538, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  - {fileID: 5942205801420598518, guid: 31ced1d76fabd1c4ebc62cb90314ce5d, type: 3}
+  cowSprites:
+  - {fileID: -5922754114360663000, guid: 191bfa85b793d6949a1bb45f7c0b3056, type: 3}
+  - {fileID: -1589296601377610331, guid: 191bfa85b793d6949a1bb45f7c0b3056, type: 3}
+  - {fileID: 1201215636998452967, guid: 191bfa85b793d6949a1bb45f7c0b3056, type: 3}
+  - {fileID: 8911921523293518287, guid: 191bfa85b793d6949a1bb45f7c0b3056, type: 3}
+  - {fileID: -2414581210190814732, guid: 191bfa85b793d6949a1bb45f7c0b3056, type: 3}
+  chickenSprites:
+  - {fileID: 8560451000399327191, guid: 43ba33b16b2cfde46b81d1ed5bf85723, type: 3}
+  - {fileID: -172105496523427829, guid: 43ba33b16b2cfde46b81d1ed5bf85723, type: 3}
+  - {fileID: -1036979789468306671, guid: 43ba33b16b2cfde46b81d1ed5bf85723, type: 3}
+  - {fileID: -7729539223606550471, guid: 43ba33b16b2cfde46b81d1ed5bf85723, type: 3}
+  - {fileID: 6835891653889965918, guid: 43ba33b16b2cfde46b81d1ed5bf85723, type: 3}
+  - {fileID: -853786803854351760, guid: 43ba33b16b2cfde46b81d1ed5bf85723, type: 3}
+  moveSpeed: 3
 --- !u!4 &421541034
 Transform:
   m_ObjectHideFlags: 0
