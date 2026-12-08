@@ -77,8 +77,8 @@ public sealed class FarmMobileUI : MonoBehaviour
         click.AddBinding("<Mouse>/leftButton");
         click.AddBinding("<Touchscreen>/primaryTouch/press");
 
-        inputModule.point = new InputActionProperty(point);
-        inputModule.leftClick = new InputActionProperty(click);
+        inputModule.point = InputActionReference.Create(point);
+        inputModule.leftClick = InputActionReference.Create(click);
         _uiActions.Enable();
     }
 
